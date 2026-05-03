@@ -1,0 +1,36 @@
+# Eclipse files
+.metadata/
+.project
+.classpath
+.settings/
+
+# Build output
+/build/
+/target/
+/out/
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Environment / local config
+.env
+*.properties.local
+
+# Java web generated files
+src/main/webapp/WEB-INF/lib/*.jar
